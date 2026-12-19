@@ -1,0 +1,15 @@
+Threat notification - EXAMPLE ONLY (hashes are the harmless EICAR test file; domains are placeholders)
+
+The loader was delivered from hxxps://cdn-update[.]example-badsite[.]com/payload/setup.exe
+and beacons to update-check[.]evil-c2[.]net over HTTPS. Secondary C2: 185.220.101[.]45 and
+2001:db8:85a3::8a2e:370:7334 (documentation range, should be dropped).
+
+Phishing sender: billing[at]invoice-portal[.]example-badsite[.]com
+Internal staging host seen: 10.20.30.40
+
+SHA256: 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+MD5:    44d88612fea8a8f36de82e1278abb02f
+SHA1:   3395856ce81f2b7382dee72602f798b642f14140
+
+Dropped files: setup.exe, loader.dll, invoice.pdf
+Legit domains contacted: www.microsoft.com
