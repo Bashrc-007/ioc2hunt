@@ -7,7 +7,7 @@ name = "ioc2hunt"
 version = "0.1.0"
 description = "Turn raw, defanged threat-intel IoCs into hunt queries for Splunk, Microsoft Defender (KQL) and Cortex XDR (XQL)."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Ahmeda Rusdan" }]
 keywords = ["threat-hunting", "ioc", "splunk", "kql", "xql", "cti", "soc"]

@@ -1,7 +1,7 @@
 # ioc2hunt
 
 ![ci](https://github.com/Bashrc-007/ioc2hunt/actions/workflows/ci.yml/badge.svg)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 **Turn raw threat-intel IoCs into ready-to-run hunt queries in seconds.**
